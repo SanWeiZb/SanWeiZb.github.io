@@ -1,0 +1,10 @@
+{
+  "_note": "加歌就在 tracks 里复制一行：title 是歌名，artist 是歌手，src 是音频路径（相对本文件所在网站的根目录）。文件放进 assets/audio/ 即可。",
+  "tracks": [
+    {
+      "title": "夜航（示例音轨）",
+      "artist": "SanWeiZb",
+      "src": "assets/audio/demo-night-drift.wav"
+    }
+  ]
+}
