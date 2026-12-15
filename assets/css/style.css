@@ -827,6 +827,112 @@ img, svg { display: block; }
   color: var(--violet-lt);
 }
 
+/* ---------- GitHub 项目 ---------- */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(170deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008));
+  transition: border-color 0.35s var(--ease), background 0.35s var(--ease),
+    transform 0.35s var(--ease);
+}
+
+.project:hover {
+  border-color: rgba(255, 106, 19, 0.45);
+  background: linear-gradient(170deg, rgba(255, 106, 19, 0.06), rgba(255, 255, 255, 0.008));
+  transform: translateY(-3px);
+}
+
+.project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-name {
+  font-size: 1.12rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.project-arrow {
+  display: inline-flex;
+  color: var(--dim);
+  transition: color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.project-arrow svg { width: 16px; height: 16px; }
+.project:hover .project-arrow {
+  color: var(--orange);
+  transform: translate(2px, -2px);
+}
+
+.project-desc {
+  flex: 1;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+.project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.project-tags li {
+  font-size: 10.5px;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--dim);
+}
+
+.project-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--dim);
+}
+.project-lang { display: inline-flex; align-items: center; gap: 6px; }
+.lang-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange);
+  display: inline-block;
+}
+
+.projects-empty {
+  grid-column: 1 / -1;
+  padding: 10px 0;
+  font-size: 13px;
+  color: var(--dim);
+}
+
+.projects-more { margin-top: 22px; }
+.projects-more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  transition: color 0.25s var(--ease);
+}
+.projects-more a:hover { color: var(--orange); }
+.projects-more svg { width: 14px; height: 14px; }
+
+@media (max-width: 760px) {
+  .projects { grid-template-columns: 1fr; }
+}
+
 /* ---------- 个人动态 ---------- */
 .moments {
   border-top: 1px solid var(--line);
