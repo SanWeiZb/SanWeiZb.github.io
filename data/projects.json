@@ -1,0 +1,33 @@
+{
+  "_note": "GitHub 项目展示：每个项目一个 { }。name 是仓库名，desc 是一句话介绍，url 是仓库地址，lang 是主要语言，tags 是标签数组，stars 是星数（0 的话可以不写）。",
+  "projects": [
+    {
+      "name": "SoulRend",
+      "desc": "Minecraft 1.8.9 战斗成长模组：收集灵魂碎片，锻造噬魂之刃，以击杀积蓄灵魂并释放灵魂新星。",
+      "url": "https://github.com/SanWeiZb/SoulRend",
+      "lang": "Java",
+      "tags": ["Minecraft", "Forge", "Mod"]
+    },
+    {
+      "name": "WoolGlass",
+      "desc": "把 1.8.9 的羊毛变成对应颜色的半透明新版玻璃质感，保留羊毛的颜色、合成与碰撞。",
+      "url": "https://github.com/SanWeiZb/WoolGlass",
+      "lang": "Java",
+      "tags": ["Minecraft", "Forge", "Mod"]
+    },
+    {
+      "name": "AimDrag",
+      "desc": "准心落在玩家身上时临时降低鼠标灵敏度，移开即恢复；不自动转视角，也不自动攻击。",
+      "url": "https://github.com/SanWeiZb/AimDrag",
+      "lang": "Java",
+      "tags": ["Minecraft", "Forge", "Mod"]
+    },
+    {
+      "name": "SanWeiZb.github.io",
+      "desc": "这个网站本身：深色底、橙色线条，纯静态、零依赖。",
+      "url": "https://github.com/SanWeiZb/SanWeiZb.github.io",
+      "lang": "HTML / CSS / JS",
+      "tags": ["个人主页", "GitHub Pages"]
+    }
+  ]
+}
