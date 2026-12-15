@@ -12,6 +12,7 @@
 | 关于我 | 简介与几个小事实 |
 | 常驻战场 | CS2 / PUBG / Minecraft |
 | 技能 | 进度条与标签 |
+| 个人动态 | 按日期排列的简短动态 |
 | 深夜电台 | 音乐播放器 |
 
 ## 技术
@@ -32,10 +33,12 @@ index.html              页面结构与全部文案
 assets/
   css/style.css         样式；配色变量在文件顶部 :root
   js/main.js            滚动出现动画、导航高亮
+  js/moments.js         个人动态渲染
   js/player.js          音乐播放器
   audio/                音频文件
   favicon.svg           站点图标
 data/playlist.json      歌单清单
+data/moments.json       个人动态
 .nojekyll               让 GitHub Pages 跳过 Jekyll 处理
 ```
 
@@ -53,4 +56,4 @@ python -m http.server 8000
 
 ---
 
-个人项目，内容与美术资源保留所有权利。
+个人项目，内容与美术资源保留所有权利，详见 [LICENSE](LICENSE)。
