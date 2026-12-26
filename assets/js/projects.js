@@ -9,20 +9,6 @@
   var wrap = document.getElementById('projectsList');
   if (!wrap) return;
 
-  var LANG_COLORS = {
-    'Java': '#b07219',
-    'JavaScript': '#f1e05a',
-    'TypeScript': '#3178c6',
-    'CSS': '#563d7c',
-    'HTML': '#e34c26',
-    'Python': '#3572a5',
-    'C++': '#f34b7d',
-    'C#': '#178600',
-    'Shell': '#89e051',
-    'Rust': '#dea584',
-    'Go': '#00add8'
-  };
-
   function make(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -63,20 +49,11 @@
       a.appendChild(top);
       a.appendChild(make('p', 'project-desc', String(p.desc || '')));
 
-      if (p.tags && p.tags.length) {
-        var tags = make('ul', 'project-tags');
-        p.tags.forEach(function (t) {
-          tags.appendChild(make('li', '', String(t)));
-        });
-        a.appendChild(tags);
-      }
-
       var meta = make('div', 'project-meta');
 
       if (p.lang) {
         var lang = make('span', 'project-lang');
         var dot = make('i', 'lang-dot');
-        dot.style.background = LANG_COLORS[p.lang] || 'var(--orange)';
         lang.appendChild(dot);
         lang.appendChild(document.createTextNode(String(p.lang)));
         meta.appendChild(lang);
