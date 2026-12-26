@@ -20,10 +20,10 @@
       "lang": "Java"
     },
     {
-      "name": "SanWeiZb.github.io",
-      "desc": "这个网站的源码。",
-      "url": "https://github.com/SanWeiZb/SanWeiZb.github.io",
-      "lang": "HTML / CSS / JS"
+      "name": "Vesper",
+      "desc": "Minecraft 1.8.9 的 Nightglass 主题 PvP 客户端。",
+      "url": "https://github.com/SanWeiZb/Vesper",
+      "lang": "Java"
     }
   ]
 }
